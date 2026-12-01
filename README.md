@@ -4,13 +4,11 @@ Micro-benchmarks comparing standard C++ containers on traversal, lookup, buildin
 
 ## Setup
 
-| | |
-|---|---|
-| CPU | Intel Core i9-12900KF (8 P-cores + 8 E-cores, 24 threads) |
-| Caches | P-core: 48 KB L1d, 1.25 MB L2 per core. E-core: 32 KB L1d, 2 MB L2 per 4-core cluster. 30 MB shared L3 |
-| OS | Windows 11 |
-| Compiler | GCC 15.2 (MinGW-w64, UCRT), `-std=c++23 -O2 -Wall -Wextra` |
-| Build | CMake + Ninja, Release |
+- **CPU:** Intel Core i9-12900KF (8 P-cores + 8 E-cores, 24 threads)
+- **Caches:** P-core: 48 KB L1d, 1.25 MB L2 per core. E-core: 32 KB L1d, 2 MB L2 per 4-core cluster. 30 MB shared L3
+- **OS:** Windows 11
+- **Compiler:** GCC 15.2 (MinGW-w64, UCRT), `-std=c++23 -O2 -Wall -Wextra`
+- **Build:** CMake + Ninja, Release
 
 ### Build and run
 
